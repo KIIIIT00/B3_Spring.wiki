@@ -44,6 +44,15 @@ $ git checkout -b result/[year]/[your name]
 $ git push origin result/[year]/[your name]
 ```
 
-# プルリクエストのルール
+## プルリクエストのルール
+### プルリクエストの仕方
+**New pull request**を押して，プルリクエストを作成する．
+![プルリクエストの仕方](https://github.com/KIIIIT00/B3_Spring/blob/main/wiki_figs/pull_request.jpg)
+プルリクエストをする際，compareの変更点をbaseに反映させる．
+**Create pull request**を押して，コメントをし，プルリクエストをする．
+![プルリクエストをするブランチの確認](https://github.com/KIIIIT00/B3_Spring/blob/main/wiki_figs/pull_base_compare.jpg)
+
 ### 追加内容
 - 追加した内容を簡潔に説明
+### プルリクエストをする際の注意点
+- baseとcomareを間違わないようにする
