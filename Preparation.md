@@ -1,10 +1,15 @@
 # 当日までの事前準備
-## 準備するもの
+
+## ✅ 必須タスク
 - [ ] VSCodeのインストール
 - [ ] Gitのインストール
 - [ ] GitHubアカウントを作成
 - [ ] GitHubにsshで接続できるようにする
-- [ ] issuesの
+- [ ] [コラボレータ申請用Issue](https://github.com/KIIIIT00/B3_Spring/issues/9)の指示通りに準備する
 - [ ] このリポジトリをクローンする
+- [ ] [GitHubWiki](https://github.com/KIIIIT00/B3_Spring/wiki)を理解する
+
+---
+🕒 **締切:** 2025/03/12
 
 
