@@ -38,10 +38,10 @@
 ## ブランチの作成方法
 ### 新たに学習結果を追加する場合
 ```bash
-$git checkout add/[year]
-$git pull origin add/[year]
-$git checkout -b result/[year]/[your name]
-$git push origin result/[year]/[your name]
+$ git checkout add/[year]
+$ git pull origin add/[year]
+$ git checkout -b result/[year]/[your name]
+$ git push origin result/[year]/[your name]
 ```
 
 # プルリクエストのルール
