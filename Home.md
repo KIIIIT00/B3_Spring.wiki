@@ -54,4 +54,4 @@ $ git push origin result/[year]/[your name]
 ### 追加内容
 - 追加した内容を簡潔に説明
 ### プルリクエストをする際の注意点
-- baseとcomareを間違わないようにする
+- baseとcompareを間違わないようにする
