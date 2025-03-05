@@ -9,9 +9,9 @@
 ├── results
 │   └── 2025 //2025年用
 │        └── [your name] //追加する学習用フォルダ
-│                 ├── result_[your name].jpg //学習結果のスクリーンショット
-│                 ├── MNIST_ML_[your name].ipynb //変更したファイル
-│                 └── MNIST_Noise_[your name].ipynb //変更したファイル
+│                 ├── accuracy_log_by_[your_name].txt
+│                 ├── loss_log_by_[your_name].txt
+│                 └── settings_by_[your_name].txt
 ├── CycleGAN.ipynb
 ├── LICENSE
 ├── MNIST_ML.ipynb
